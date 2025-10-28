@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.Bhanuprakash;
+package com.bhanuprakash.jaxb;
 
 import java.util.ArrayList;
 
